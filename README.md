@@ -4,7 +4,7 @@ Superstore retail sales analysis (2015–2018) using Excel and Power BI: data cl
 
 Exploratory data analysis and dashboard of Superstore retail sales (2015–2018), covering customer purchase volume, monthly seasonality, category revenue and discount sensitivity.
 
-![Dashboard](images/dashboard.png)
+![Dashboard](https://github.com/anamshujaat26/Superstore-Retail-Sales/blob/5ef6f7e63259a63bc3d3ad6c3171aa25d8850f10/Superstore_sales_Dashboard.png)
 
 ## Tools
 - **Excel:** data cleaning, summary analysis, business findings
